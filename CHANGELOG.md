@@ -1,3 +1,6 @@
+#### 2026-11-30 - 1.0.7
+* Add support for package install options (#6, @kuleuven).
+* Fix legacy facts (#5, @osgpcq).
 * Support vrrp_script entries with a new scripts parameter.
 
 #### 2025-02-04 - 1.0.6

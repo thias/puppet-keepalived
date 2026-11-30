@@ -1,6 +1,6 @@
 {
   "name": "thias-keepalived",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "author": "Matthias Saou",
   "license": "Apache-2.0",
   "summary": "Keepalived module, for both or either of LVS and VRRP.",
@@ -11,11 +11,11 @@
   "operatingsystem_support": [
     {
     "operatingsystem": "RedHat",
-    "operatingsystemrelease": [ "5", "6", "7", "8", "9" ]
+    "operatingsystemrelease": [ "7", "8", "9", "10" ]
     },
     {
     "operatingsystem": "CentOS",
-    "operatingsystemrelease": [ "5", "6", "7", "8", "9" ]
+    "operatingsystemrelease": [ "7", "8", "9", "10" ]
     },
     {
       "operatingsystem": "Gentoo"
