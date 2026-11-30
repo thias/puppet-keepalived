@@ -41,13 +41,13 @@ passed into the `$global_defs` and `$instances` hash parameters. Their
 structure follows the structure of the `keepalived.conf` file :
 
 ```puppet
-case $::hostname {
+case $facts['networking']['hostname'] {
   'web1':  { $vrrp_state = 'MASTER' $vrrp_priority = '50' }
   default: { $vrrp_state = 'BACKUP' $vrrp_priority = '10' }
 }
 class { '::keepalived::vrrp':
   global_defs => {
-    router_id => $::hostname,
+    router_id => $facts['networking']['hostname'],
   },
   instances => {
     web => {
@@ -79,7 +79,7 @@ keepalived::vrrp::global_defs_defaults:
   notification_email:
     - 'root@example.com'
   notification_email_from: 'root@example.com'
-  router_id: "%{::hostname}"
+  router_id: "%{facts.networking.hostname}"
   smtp_connect_timeout: '30'
   smtp_server: '10.0.45.156'
 ```
