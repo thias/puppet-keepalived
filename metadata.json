@@ -4,7 +4,7 @@
   "author": "Matthias Saou",
   "license": "Apache-2.0",
   "summary": "Keepalived module, for both or either of LVS and VRRP.",
-  "source": "git://github.com/thias/puppet-keepalived",
+  "source": "https://github.com/thias/puppet-keepalived",
   "project_page": "https://github.com/thias/puppet-keepalived",
   "issues_url": "https://github.com/thias/puppet-keepalived/issues",
   "tags": ["keepalive", "lvs", "vrrp"],
